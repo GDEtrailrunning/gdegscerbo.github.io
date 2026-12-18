@@ -138,7 +138,7 @@ h2::after {
 }
 
 .sub-container h2 {
-  background: linear-gradient(135deg, #1473be 0%, #1f95e9 55%, #38bdf8 100%);
+  background: linear-gradient(135deg, #be2814 0%, #e9661f 55%, #f8a838 100%);
   color: var(--color-white);
   padding: 1.35rem var(--spacing-lg);
   margin: 0;
@@ -332,12 +332,16 @@ h6 {
   min-height: auto;
 }
 
+.imagen-chica-container {
+  max-width: 300px;
+  width: 100%;
+  margin: 0 auto;
+}
+
 .imagen-chica {
   width: 100%;
   height: auto;
   display: block;
-  max-width: 100%;
-  border-radius: var(--border-radius);
 }
 
 /* ============================================================================
