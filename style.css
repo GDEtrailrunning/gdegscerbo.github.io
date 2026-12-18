@@ -103,17 +103,48 @@ h1 {
 }
 
 h2 {
-  background-color: var(--color-primary);
+  background: linear-gradient(135deg, #1473be 0%, #1f95e9 55%, #38bdf8 100%);
   color: var(--color-white);
   font-size: 1.4em;
   margin: 0;
-  padding: var(--spacing-md);
+  padding: 1.35rem var(--spacing-lg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 20px rgba(31, 149, 233, 0.18);
   font-family: var(--font-primary);
   font-weight: 600;
   text-align: center;
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: var(--spacing-sm);
+  overflow: hidden;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+h2::before,
+h2::after {
+  content: "";
+  width: clamp(28px, 5vw, 64px);
+  height: 2px;
+  flex: 0 0 auto;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.95));
+  border-radius: 999px;
+}
+
+h2::after {
+  transform: rotate(180deg);
+}
+
+.sub-container h2 {
+  background: linear-gradient(135deg, #1473be 0%, #1f95e9 55%, #38bdf8 100%);
+  color: var(--color-white);
+  padding: 1.35rem var(--spacing-lg);
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.4em;
+  text-align: center;
 }
 
 h3 {
