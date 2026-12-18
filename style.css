@@ -103,7 +103,7 @@ h1 {
 }
 
 h2 {
-  background: linear-gradient(135deg, #1473be 0%, #1f95e9 55%, #38bdf8 100%);
+  background: linear-gradient(135deg, #be1414 0%, #e96c1f 55%, #f8a538 100%);
   color: var(--color-white);
   font-size: 1.4em;
   margin: 0;
